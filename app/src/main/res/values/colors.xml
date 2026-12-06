@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Иконки интерфейса -->
+    <color name="icon_color">#616161</color>
+
+    <!-- FAB (Material 3 baseline, light) -->
+    <color name="fab_bg">#EADDFF</color>
+    <color name="fab_icon">#21005D</color>
+
+    <!-- Иконка приложения -->
+    <color name="launcher_background">#FF8F00</color>
+</resources>
