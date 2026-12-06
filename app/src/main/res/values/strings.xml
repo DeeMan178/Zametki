@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Заметки</string>
+    <string name="search_hint">Поиск заметок</string>
+    <string name="empty_notes">Пока нет заметок.\nНажмите «+», чтобы создать первую.</string>
+    <string name="new_note">Новая заметка</string>
+    <string name="edit_note">Редактирование</string>
+    <string name="title_hint">Заголовок</string>
+    <string name="text_hint">Текст заметки</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="note_deleted">Заметка удалена</string>
+    <string name="undo">Отменить</string>
+    <string name="untitled">Без названия</string>
+    <string name="empty_note">Пустая заметка</string>
+</resources>
